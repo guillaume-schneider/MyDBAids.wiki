@@ -13,7 +13,7 @@ MySQL Generator Value is a versatile Python tool designed for generating realist
 - [Customizing Data Generation](customizing-data-generation.md): Detailed guide on how to customize the data generation process to suit your specific needs.
 
 ## Advanced Topics
-- [Working with Blueprints](working-with-blueprints.md): Understand how to create and modify blueprints for data generation.
+- [Working with Blueprints](https://github.com/guillaume-schneider/mysql-generator-value/wiki/Working-with-Blueprints): Understand how to create and modify blueprints for data generation.
 - [Using Faker with MySQL Generator Value](using-faker-with-mysql-generator-value.md): Learn how to leverage the Faker library to generate diverse types of data.
 
 ## Support and Contribution
