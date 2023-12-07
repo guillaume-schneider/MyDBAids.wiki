@@ -53,4 +53,4 @@ The MyDBAids tool uses the Faker module to generate data. Faker is a Python libr
 
 ## Additional Resources
 - [Faker Documentation](https://faker.readthedocs.io/en/master/): Detailed guide on Faker methods and usage.
-- [MySQL Generator Value GitHub Repository](https://github.com/guillaume-schneider/MyDBAids): Link to the project repository for more information and updates.
+- [MyDBAids GitHub Repository](https://github.com/guillaume-schneider/MyDBAids): Link to the project repository for more information and updates.
